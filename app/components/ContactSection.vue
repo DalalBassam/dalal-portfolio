@@ -131,31 +131,6 @@
             dalalbassam2@gmail.com
           </a>
 
-          <a
-            href="tel:+20123456789"
-            class="flex items-center gap-3 text-gray-300 hover:text-accent-green transition-colors group"
-          >
-            <div
-              class="w-10 h-10 rounded-lg bg-white/5 flex items-center justify-center group-hover:bg-accent-green/10 transition-colors"
-            >
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                class="w-5 h-5"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="2"
-                  d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
-                />
-              </svg>
-            </div>
-            +962 797381979
-          </a>
-
           <div class="flex items-center gap-3 text-gray-300">
             <div
               class="w-10 h-10 rounded-lg bg-white/5 flex items-center hover:text-accent-green transition-colors justify-center"
